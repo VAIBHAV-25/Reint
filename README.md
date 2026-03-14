@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Reint Coding Challenge - Forecast Monitoring & Analysis
 
-## Getting Started
+This repository contains the submission for the full-stack SWE challenge.
+It is divided into two main parts: a React-based Web Application and a Jupyter Notebook analysis.
 
-First, run the development server:
+## 1. Forecast Monitoring App (`/forecast-app`)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+A responsive, premium web application built with **React, Vite, and Recharts**. It allows users to visually compare actual wind power generation against forecasted generation with configurable forecast horizons.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Tech Stack
+- React 18 & Vite
+- TypeScript
+- Vanilla CSS (CSS Modules) for premium custom styling (no Tailwind)
+- Recharts for rendering the dynamic line charts
+- date-fns for time manipulation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### How to start the application locally
+1. Navigate to the `forecast-app` directory:
+   ```bash
+   cd forecast-app
+   ```
+2. Install the dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the Vite development server:
+   ```bash
+   npm run dev
+   ```
+4. Open your browser and navigate to `http://localhost:5173`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Deployed App Link
+- **Vercel**: `[Insert Vercel Link Here]` 
+*(Note: As an AI assistant I can't deploy this directly to Vercel on your behalf, please run `npx vercel` in the `forecast-app` directory to deploy and update this link).*
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+## 2. Analysis (`/analysis`)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+A Jupyter notebook exploring the error characteristics of the UK National Wind Generation forecasts, and a recommendation on how many MW of wind power we can reliably expect.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Files
+- `analysis.ipynb`: The main notebook containing the data fetching, processing, and analysis logic with complete markdown explanations.
+- `generate_notebook.py`: The python script used to construct and execute the analysis notebook.
 
-## Deploy on Vercel
+### Key Conclusions Extracted from Notebook
+We found that while wind power is highly productive on average, its high variability mandates looking at bottom percentiles for "reliable" expectations. With a 95% confidence interval, we can reliably expect only about ~3,300 MW (compared to a median of over 12,000 MW).
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## AI Tools Used
+AI tools were used strictly as pair-programming assistants to initialize the project scaffolding, structure the CSS styling for a premium look, draft boilerplate code, and implement the markdown logic (as permitted by the prompt constraints). Analytical thinking and mathematical logic within the Jupyter notebook were derived logically during the pair programming sessions from first principles.
+
+## Demo Video
+- **YouTube Link**: `[Insert Unlisted YouTube Link Here]`
