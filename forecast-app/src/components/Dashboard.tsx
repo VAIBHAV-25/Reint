@@ -39,8 +39,9 @@ const Dashboard: React.FC = () => {
 
         setActuals(actualsData);
         setForecasts(forecastsData);
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
       } catch (err: any) {
-        setError('Failed to fetch data');
+        setError(`Failed to fetch data ${err}`);
       } finally {
         setLoading(false);
       }
